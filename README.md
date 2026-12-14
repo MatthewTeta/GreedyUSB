@@ -28,8 +28,15 @@ priority, and lets go the instant you ask Windows to eject.
 
 ## Install
 
+Download a zip from the [releases page](https://github.com/MatthewTeta/GreedyUSB/releases),
+extract it and run `.\scripts\install.ps1` from an elevated PowerShell. The plain zip needs the
+[.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0); the
+`self-contained` zip bundles it.
+
+Or build from source:
+
 ```powershell
-git clone https://github.com/MatthewTeta/UsbBackup.git GreedyUSB
+git clone https://github.com/MatthewTeta/GreedyUSB.git
 cd GreedyUSB
 .\scripts\build.ps1                  # build, test, publish to .\publish
 .\scripts\install.ps1                # elevated: installs to Program Files, registers + starts service, tray at logon
