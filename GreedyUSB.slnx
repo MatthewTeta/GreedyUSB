@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GreedyUSB.Core/GreedyUSB.Core.csproj" />
+    <Project Path="src/GreedyUSB.Service/GreedyUSB.Service.csproj" />
+    <Project Path="src/GreedyUSB.Tray/GreedyUSB.Tray.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GreedyUSB.Core.Tests/GreedyUSB.Core.Tests.csproj" />
+  </Folder>
+</Solution>
